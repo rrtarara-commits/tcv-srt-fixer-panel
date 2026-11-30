@@ -7,19 +7,25 @@ Compatible with Adobe Premiere Pro 2024, 2025, 2026, and 2027+ (macOS & Windows)
 
 
 ---------------------------------------------------------------------------
-1. HOW TO INSTALL (NO CODING OR TERMINAL REQUIRED)
+1. HOW TO INSTALL (RECOMMENDED: .ZXP — NO MACOS SECURITY BLOCKS)
 ---------------------------------------------------------------------------
 
-ON MAC (macOS):
+RECOMMENDED (MAC & WINDOWS — .ZXP):
+  1. Download and open Anastasiy's Extension Manager (https://install.anastasiy.com)
+     or ZXPInstaller (https://zxpinstaller.com).
+  2. Drag and drop "TCV-SRT-Fixer-v1.0.0.zxp" into the app.
+  3. Restart Adobe Premiere Pro.
+
+ALTERNATIVE — SCRIPT INSTALLER ON MAC (macOS):
   1. Open this folder in Finder.
   2. Double-click "Install-Mac.command".
-     * TIP: If macOS shows a security prompt ("cannot be opened because it is
-       from an unidentified developer"), simply RIGHT-CLICK (or Control-Click)
-       on "Install-Mac.command" and select "Open" -> "Open".
-  3. A window will pop up, install the panel, and say "[SUCCESS]".
-  4. Restart Adobe Premiere Pro.
+     * IF MACOS BLOCKS IT (macOS 15+ Sequoia no longer allows Right-Click > Open):
+       1. Open Terminal (Cmd+Space, type "Terminal", press Enter).
+       2. Type:  bash   (with a space after bash)
+       3. Drag "Install-Mac.command" into the Terminal window and press Enter.
+  3. Wait for "[SUCCESS]", then restart Adobe Premiere Pro.
 
-ON WINDOWS (Windows 10 / 11):
+ALTERNATIVE — SCRIPT INSTALLER ON WINDOWS (Windows 10 / 11):
   1. If this folder is inside a .zip file, Extract/Unzip it first.
   2. Double-click "Install-Windows.bat".
   3. Restart Adobe Premiere Pro.

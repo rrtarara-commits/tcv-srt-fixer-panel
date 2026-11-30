@@ -46,12 +46,22 @@ Built directly from the specification and engine of [`tcv-srt-fixer.ai.studio`](
 
 We provide three simple ways to install the panel—pick the one that best suits your team:
 
-### Option 1: 1-Click Double-Click Installer (Easiest for Teammates — No Terminal Required!)
+### Option 1: Signed `.zxp` Installer (Recommended — Avoids macOS Gatekeeper Blocks)
 
-1. Download the [TCV-SRT-Fixer-Installer.zip](https://github.com/rrtarara-commits/tcv-srt-fixer-panel/releases) package and unzip it.
+Works on macOS (including Sequoia 15+) and Windows with no Terminal commands or security bypasses:
+1. Download `TCV-SRT-Fixer-v1.0.0.zxp` from [Releases](https://github.com/rrtarara-commits/tcv-srt-fixer-panel/releases).
+2. Open [Anastasiy's Extension Manager](https://install.anastasiy.com/) or [ZXP Installer (aescripts)](https://zxpinstaller.com/).
+3. Drag and drop the `.zxp` file into the app.
+4. Restart Adobe Premiere Pro and open `Window > Extensions > TCV SRT Fixer`.
+
+---
+
+### Option 2: 1-Click Script Installer
+
+1. Download and unzip the repository or release archive.
 2. Run the installer for your operating system:
    - **macOS:** Double-click `Install-Mac.command` in Finder.
-     *(Terminal opens, automatically copies the panel into Adobe's extension folder, registers Premiere Pro compatibility, and confirms completion. Press Enter to exit).*
+     - *macOS 15+ (Sequoia) security block:* If macOS blocks `Install-Mac.command` and does not show "Open Anyway" in System Settings, open **Terminal**, type `bash ` (with a trailing space), drag `Install-Mac.command` into the Terminal window, and press **Enter**.
    - **Windows:** Double-click `Install-Windows.bat` in File Explorer.
      *(Copies the extension to `%APPDATA%\Adobe\CEP\extensions` and sets Registry keys).*
 3. Restart Adobe Premiere Pro, then open:
@@ -59,12 +69,12 @@ We provide three simple ways to install the panel—pick the one that best suits
 
 ---
 
-### Option 2: Drag-and-Drop `.zxp` Installer (Via ZXP Installer GUI)
+### Building a Signed `.zxp` (Maintainers)
 
-If your editors use [ZXP Installer (aescripts)](https://zxpinstaller.com/) or [Anastasiy's Extension Manager](https://install.anastasiy.com/):
-1. Download `com.tcv.srtfixer.panel.zxp`.
-2. Drag and drop the `.zxp` file onto ZXP Installer.
-3. Restart Premiere Pro and open `Window > Extensions > TCV SRT Fixer`.
+```bash
+./build-zxp.sh
+```
+Builds and verifies `dist/TCV-SRT-Fixer-v<version>.zxp` using Adobe's `ZXPSignCmd`, an ephemeral self-signed certificate (never committed), and Apple's TSA timestamp server.
 
 ---
 

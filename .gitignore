@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# ZXP build cache & private signing keys (NEVER commit .p12)
+.cache/
+*.p12
+*.pfx

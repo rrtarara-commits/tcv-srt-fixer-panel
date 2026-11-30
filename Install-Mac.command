@@ -30,6 +30,9 @@ cp -R "$DIR/jsx" "$EXTENSION_DIR/"
 cp "$DIR/index.html" "$EXTENSION_DIR/"
 cp "$DIR/.debug" "$EXTENSION_DIR/"
 
+# Clear macOS quarantine attribute on copied files if present
+xattr -dr com.apple.quarantine "$EXTENSION_DIR" 2>/dev/null || true
+
 # Enable PlayerDebugMode for CSXS versions 9 through 20 (Premiere Pro 2020 through 2027+)
 echo "[2/2] Enabling Premiere Pro compatibility (CSXS 9-20)..."
 for v in {9..20}; do
